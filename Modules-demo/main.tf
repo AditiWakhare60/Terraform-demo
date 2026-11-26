@@ -4,6 +4,6 @@ provider "aws" {
 
 module "ec2_instance" {
     source = "./modules/ec2_instance"
-    ami_val = "ami-0c02fb55956c7d316"
+    ami_val = "ami-02f853b31ccb5871f"
     instance_type_val = "t3.micro"
 }
